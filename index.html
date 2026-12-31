@@ -1,417 +1,175 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="zh-CN">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#faf9f6">
+<meta name="description" content="刘朝令的个人网站。专注零售电商数字化与 AI 应用开发，涵盖企业数仓、经营分析、智能问数和会员运营。">
+<title>刘朝令 · 零售电商数字化与 AI 应用开发</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+<script defer src="knot.js"></script>
 
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="">
-  <meta name="author" content="">
-
-  <title>小刘的Resume</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom fonts for this template -->
-  <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet">
-  <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
-  <link href="css/resume.min.css" rel="stylesheet">
-  <script>
-    // 获取当前日期
-    var currentDate = new Date();
-    // 提取当前年份
-    var currentYear = currentDate.getFullYear();
-    // 指定起始年份
-    var startYear = 2019;
-    // 计算工作经验年数
-    var workExperience = currentYear - startYear;
-    var age = currentYear - 1998 +1;
-  </script>
 </head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" height="13" width="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+</svg>
+<header>
+<div class="wrap bar">
+<a class="logo" href="#home" aria-label="刘朝令首页"><img width="33" height="33" src="mark.svg" alt="">Chaoling Liu</a>
+<nav id="nav" aria-label="主导航">
+<a href="#home" aria-current="location">关于我</a><a href="#work">工作经历</a><a href="#projects">项目实践</a><a href="#skills">专业技能</a>
+</nav>
+<button class="menu" aria-expanded="false" aria-controls="nav" aria-label="导航菜单"><i></i><i></i></button>
+</div></header>
+<main>
+<section id="home" class="wrap">
 
-<body id="page-top">
+<div class="hero">
+<div class="intro">
+<div class="overline">Retail Data &amp; AI</div>
+<h1>刘朝令<span>.</span></h1>
+<h2>零售数据中台与 AI 应用开发</h2>
+<p><strong>7 年数据开发与经营分析经验。</strong>精通离线与实时数仓开发。与商品、财务和运营团队统一指标，让业务人员能用 BI 和智能问数独立分析经营问题。</p>
+<div class="actions"><a class="btn" href="#contact"><svg><use href="#mail"/></svg>联系我</a><span><svg><use href="#pin"/></svg>北京 / 上海</span></div>
+</div>
+<div class="art">
+<canvas aria-hidden="true" id="knot"></canvas>
+<button class="motion" aria-label="暂停动画" aria-controls="knot" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6v12M15.5 6v12"/></svg><span>暂停</span></button>
+</div>
+</div>
+<div class="domains" role="group" aria-label="业务领域，选择查看项目实践">
+<a href="#product" class="domain"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7 12 2l9 5v10l-9 5-9-5z M3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></svg><strong>商品经营</strong><span>商品结构与品销报告</span></a>
+<a href="#finance" class="domain"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h14v20l-3-2-4 2-4-2-3 2zM9 6l3 3 3-3M9 10h6m-6 3h6m-3-3v6"/></svg><strong>财务分析</strong><span>收入对账与渠道利润</span></a>
+<a href="#delivery" class="domain"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 5h12v12H8M4 17H2V5M14 9h5l3 4v4h-2m-4 0h-2M8 18a2 2 0 1 1-4 0 2 2 0 0 1 4 0m12 0a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg><strong>订单履约</strong><span>物流预警与仓配对账</span></a>
+<a href="#member" class="domain"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M2 21v-1a7 6 0 0 1 14 0v1M16 7h6m-3-3v6"/></svg><strong>用户增长</strong><span>会员分层与复购运营</span></a>
+<a href="#service" class="domain"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11V9a8 8 0 0 0-16 0v2m0 0H2v6h4v-6zm16 0h2v6h-4v-6zm0 6q0 4-5 4h-3M9 13q3 3 6 0"/></svg><strong>用户服务</strong><span>店铺评分与客服转化</span></a>
+</div></section>
+<section class="wrap block" id="work">
+<div class="heading"><h2>工作经历</h2><span>Experience</span></div>
 
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">刘小刘的刘小刘</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/me.jpg" alt="">
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#about">简介</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#experience">生活中的我</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#education">教育背景</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#skills">技术栈</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#interests">工作经历</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#awards">想法和目标</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link js-scroll-trigger" href="#resume">简历下载</a>
-        </li>
-      </ul>
-    </div>
-  </nav>
+<section class="job">
+<div class="meta"><time>2024.07 — 至今</time><h3>Ubras</h3><p>彼悦科技</p><div>高级大数据工程师　北京</div></div>
+<div class="record">
+<p class="brief">作为数据中台核心负责人，统筹数据湖、离线数仓与实时数仓建设，负责观远 BI 平台的开发、维护及业务推广。</p>
+<dl class="stats">
+<div><dt>BI 平台覆盖用户</dt><dd>1,000<span>+</span></dd></div>
+<div><dt>人工对账工作量减少</dt><dd>60<span>%</span></dd></div>
+<div><dt>履约成本差异降低</dt><dd>15<span>%</span></dd></div></dl>
+<dl class="responsibilities"><div><dt>平台架构</dt><dd>打通 OMS、PLM、PIM、TMS、CRM 等源系统，建设数据湖，沉淀订单、商品、物流和会员明细。基于 DataWorks 编排离线加工任务，结合 Flink 和 Hologres 建设实时数仓，统一商品、渠道和用户维度。</dd></div>
+<div><dt>指标与 BI</dt><dd>与财务、商品、运营和客服团队共同定义指标口径，建设可复用的主题数据集。通过观远 BI 交付管理报表、品销报告和运营看板，支持从公司、渠道到店铺和商品的逐层分析。</dd></div>
+<div><dt>财务与商品</dt><dd>建立渠道收入对账、费用分摊与利润核算模型，开发管理损益表和税务报表，推动月末对账自动化。将投流费用、商品结构与渠道利润结合，支持月度经营复盘。</dd></div>
+<div><dt>仓储物流</dt><dd>关联订单、出库单和运单，追踪下单至签收的履约全流程，实时预警物流异常。搭建仓库作业费及快递运费对账体系，帮助仓配和财务团队核查差异。</dd></div>
+<div><dt>会员与服务</dt><dd>统一全域会员、权益会员和新老客口径，围绕首购、复购和召回制定分层增长策略。建立会员积分预警、用户反馈（VOC）、店铺评分及客服转化监控机制。</dd></div>
+<div><dt>AI 应用</dt><dd>参与智能问数与经营分析应用开发，将自然语言问题映射到业务指标和分析维度，支持业务人员自主查询，结合标准报表核验结果。</dd></div></dl>
+<p class="stack"><strong>技术栈</strong>DataWorks、Flink、Hologres、观远 BI、SQL、Codex</p>
+</div></section>
 
-  <div class="container-fluid p-0">
+<section class="job">
+<div class="meta"><time>2023.05 — 2024.05</time><h3>Full of Hope</h3><p>上海时宜品牌管理</p><div>企业数仓建设　上海</div></div>
+<div class="record">
+<p class="brief">规划企业数仓架构，建立统一的财务数据模型和企业 KPI 体系，推动财务、商务与运营部门按同一套规则分析经营情况。</p>
 
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="about">
-      <div class="w-100">
-         <h1 class="mb-0">刘
-          <span class="text-primary">朝令</span>
-        </h1>
-        <div class="subheading mb-5"><br>
-          <div class="subheading mb-3"></div>
-<!--          <a>页面正在开发中</a>-->
-          <a>性  别：  男</a><br>
-          <a>年  龄：  </a><script>document.write(age);</script><br>
-          <a>籍  贯：  河南濮阳</a><br>
-          <a>学历： 本科 </a><br>
-          <a>毕业时间： 2019 年 </a><br>
-          <a>工作经验：  </a><script>document.write(workExperience);</script> 年<br>
-          <a>求职地区：  北京/上海</a><br>
-          <a>求职意向： 大数据开发/数据仓库</a><br>
-          <a>手机/微信： 13525274212</a><br>
-          <a>电子  邮箱：</a><a href="mailto:13525274212@163.com">13525274212@163.com</a><br>
+<dl class="responsibilities"><div><dt>数仓架构</dt><dd>使用 Python、Java 与 DataX 接入电商平台及 ERP 数据。在 Greenplum 上设计 ODS、DWD、DIM、DWS、ADS 五层架构，分离源数据、交易明细、公共维度、主题汇总和应用数据。</dd></div>
+<div><dt>收入确认</dt><dd>与财务、商务逐一梳理直播、短视频及达人分销渠道的收入确认规则，将各渠道的核算逻辑整合进公司首个统一财务数据模型，供财务报表与经营分析共用。</dd></div>
+<div><dt>指标治理</dt><dd>牵头梳理 GMV、收入、库存等核心指标的计算逻辑和统计范围，将规则落实到业务数据集市，推动各部门统一采用。</dd></div>
+<div><dt>BI 迁移</dt><dd>将报表平台从 Tableau 迁移至 FineReport，围绕财务核算、渠道经营和运营 KPI 交付 30 余张看板。</dd></div></dl>
+<p class="stack"><strong>技术栈</strong>Greenplum、DataX、Python、Java、Tableau、FineReport</p>
+</div></section>
 
-        </div>
+<section class="job">
+<div class="meta"><time>2021.08 — 2023.04</time><h3>上海海鼎信息工程</h3><div>高级数据开发工程师　上海</div></div>
+<div class="record">
+<p class="brief">参与商业地产数据中台产品研发，为多家大型集团交付标准化数据仓库、管理层看板及定制分析报表。</p>
 
-        </div>
-      <div class="resume-date text-md-right">
-<!--        <span class="text-primary"> <img src="img/me.jpg" width="200" height="300"></span>-->
-      </div>
-<!--        <p class="lead mb-5">我就是练习时长好几年的Java练习生&#45;&#45;刘小黑.</p>-->
-<!--        <p class="lead mb-5">请多多为我投票吧...</p>-->
-<!--        <div class="social-icons">-->
-<!--          <a href="#">-->
-<!--            <i class="fab fa-linkedin-in"></i>-->
-<!--          </a>-->
-<!--          <a href="#">-->
-<!--            <i class="fab fa-github"></i>-->
-<!--          </a>-->
-<!--          <a href="#">-->
-<!--            <i class="fab fa-twitter"></i>-->
-<!--          </a>-->
-<!--          <a href="#">-->
-<!--            <i class="fab fa-facebook-f"></i>-->
-<!--          </a>-->
-<!--        </div>-->
-      </div>
-    </section>
+<dl class="responsibilities"><div><dt>产品研发</dt><dd>基于 Oracle、MySQL 设计和维护标准数仓，使用 Talend、DataX、Python 开发数据抽取与转换任务。参与 ETL 编排工具研发，支持多家集团部署，系统运行稳定性超过 99%。</dd></div>
+<div><dt>经营分析</dt><dd>将集团共用的财务、销售、租赁及运营指标沉淀为标准报表。根据不同客户的经营管理与汇报需求，使用 FineReport 和 FineBI 定制管理层仪表盘。</dd></div>
+<div><dt>多源接入</dt><dd>使用 Python 和 Java 开发数据集成程序，接入第三方客流、车流和会员数据，通过 API 服务与实时大屏向商场运营团队展示现场客流变化。</dd></div></dl>
+<p class="stack"><strong>技术栈</strong>Oracle、MySQL、Talend、DataX、Python、Java、FineReport、FineBI</p>
+</div></section>
 
-    <hr class="m-0">
+<section class="job">
+<div class="meta"><time>2019.12 — 2021.07</time><h3>波司登集团</h3><div>数据仓库工程师　江苏</div></div>
+<div class="record">
+<p class="brief">负责集团 Oracle 数据仓库和 ETL 工作流的开发与维护，支持销售、财务、商品、人力等部门开展日常经营分析。</p>
 
-    <section class="resume-section p-3 p-lg-5 d-flex justify-content-center" id="experience" >
+<dl class="responsibilities"><div><dt>数据加工</dt><dd>使用 Kettle 构建和维护业务系统的数据抽取、转换与加载流程，管理任务依赖和运行状态，保障核心报表的数据准确性与稳定性。</dd></div>
+<div><dt>性能优化</dt><dd>针对耗时较长的核心报表，优化 Oracle PL/SQL 存储过程与函数，调整报表取数逻辑，核心报表查询性能提升 40%。</dd></div>
+<div><dt>自助分析</dt><dd>梳理多部门反复提出的取数需求，将常用查询做成可筛选的 BI 报表，让业务人员自行查看经营数据，临时报表需求减少 50%。</dd></div></dl>
+<p class="stack"><strong>技术栈</strong>Oracle、PL/SQL、Kettle、BI 报表开发</p>
+</div></section>
+</section>
+<section class="wrap block" id="projects">
+<div class="heading"><h2>项目实践</h2><span>Selected work</span></div>
+<div class="projects">
+<div class="choices" role="group" aria-label="选择项目"><button aria-controls="finance" aria-pressed="true">财务与管理报表</button><button aria-controls="profit" aria-pressed="false">渠道利润与投流</button><button aria-controls="product" aria-pressed="false">商品结构与品销</button><button aria-controls="delivery" aria-pressed="false">仓储物流与履约</button><button aria-controls="member" aria-pressed="false">用户与会员运营</button><button aria-controls="service" aria-pressed="false">用户体验与客服</button><button aria-controls="ask" aria-pressed="false">AI 智能问数</button></div>
+<div class="cases" aria-live="polite">
+<article id="finance">
+<div class="case-label">财务与管理报表</div><h3>销售额、确认收入和渠道回款，差额出在哪里？</h3>
+<h4>收入对账</h4><p>与财务、商务团队逐渠道梳理收入确认规则。把交易明细、退款记录与渠道结算账单对应起来，区分跨期结算与金额不符，保留可追溯到订单的差异明细。</p><h4>月末关账</h4><p>按财务核算口径汇总渠道收入和费用，开发月度管理报表、管理损益表及税务报表。财务人员可从汇总差异回到明细，集中核查未匹配的账款。</p>
+<div class="kpi"><h4>关键指标</h4><p>确认收入 / 渠道结算金额 / 对账差异额 / 未匹配订单数</p></div>
+</article>
+<article id="profit">
+<div class="case-label">渠道利润与投流</div><h3>销售增长的渠道，利润为什么没有同步增长？</h3>
+<h4>费用分摊</h4><p>与财务团队明确哪些费用可以直接归属渠道，哪些费用需要按约定规则分摊。把收入、成本、投流费用和其他渠道费用纳入同一张管理损益表。</p><h4>经营复盘</h4><p>从渠道利润变化切入，分别比较销售结构、投流占比与费用负担。把运营侧的投放表现和财务侧的盈利结果放在一起，识别利润变化来自哪里。</p>
+<div class="kpi"><h4>关键指标</h4><p>渠道利润 / 利润率 / 投流费用率 / 投入产出比</p></div>
+</article>
+<article id="product">
+<div class="case-label">商品结构与品销</div><h3>同一个品牌在不同渠道，靠哪些商品贡献销售？</h3>
+<h4>品销报告</h4><p>将商品主数据与渠道交易明细关联，按品类、款式和 SKU 汇总销量、销售额与销售占比。在品销报告中对比不同渠道的主销商品和品类构成。</p><h4>结构分析</h4><p>把销售变化拆到品类和单品，区分原有主销款销量变化与商品组合变化。结合渠道利润分析，帮助运营团队判断销售贡献集中在哪些商品。</p>
+<div class="kpi"><h4>关键指标</h4><p>销售额 / 销量 / 品类销售占比 / SKU 销售贡献</p></div>
+</article>
+<article id="delivery">
+<div class="case-label">仓储物流与履约</div><h3>一笔订单卡在哪个环节，仓配费用是否准确？</h3>
+<h4>订单全链路</h4><p>关联订单、出库单与物流单号，记录下单、出库、揽收、在途和签收时间。按节点监控待发货、揽收延迟及在途停滞，实时预警并定位到仓库、承运商和订单。</p><h4>仓储与物流对账</h4><p>分别核对仓库作业费用与快递运费，将仓库和承运商账单关联至出库单与运单。按仓库、承运商汇总差异，保留明细供财务与仓配团队核查。</p>
+<div class="kpi"><h4>关键指标</h4><p>出库时长 / 揽收及时率 / 签收时长 / 异常订单量 / 履约成本差异</p></div>
+</article>
+<article id="member">
+<div class="case-label">用户与会员运营</div><h3>新客有没有回来，会员权益覆盖了哪些人？</h3>
+<h4>全域会员口径</h4><p>统一跨渠道用户与会员的统计范围，区分会员身份、权益状态和新老客。按首次购买时间划分客群，在相同观察期内比较首购到二购的转化和复购表现。</p><h4>生命周期运营</h4><p>按用户生命周期拆分新客首购、老客复购和沉默用户召回，制定会员分层增长策略。跟踪权益覆盖和积分变化，设置积分异常预警，为不同阶段的运营复盘提供依据。</p>
+<div class="kpi"><h4>关键指标</h4><p>新客占比 / 权益会员数 / 二购转化率 / 用户复购率 / 复购周期</p></div>
+</article>
+<article id="service">
+<div class="case-label">用户体验与客服</div><h3>店铺评分下降时，哪些反馈值得优先跟进？</h3>
+<h4>用户之声（VOC）</h4><p>将用户评价与客服反馈按店铺和问题类型归集，从商品、物流、服务等维度梳理高频问题。对照店铺评分走势，定位负面反馈集中的时段与环节。</p><h4>评分与转化监控</h4><p>按店铺监控评分走势，统一客服咨询人数和咨询后下单人数的统计口径，跟踪咨询到下单的转化率。将评分波动与客服转化变化放在同一时间范围内复盘，区分服务体验和成交问题。</p>
+<div class="kpi"><h4>关键指标</h4><p>店铺评分 / 负面反馈占比 / 咨询人数 / 客服转化率 / 客服满意度</p></div>
+</article>
+<article id="ask">
+<div class="case-label">AI 智能问数</div><h3>“上月各渠道的老客复购率是多少？”</h3>
+<h4>业务语义</h4><p>业务人员用一句话提问，系统需要识别统计周期、渠道维度、老客范围和复购口径。我参与开发智能问数与 AI 分析应用，把这些业务定义与数仓指标对应起来。</p><h4>结果核验</h4><p>以这个问题为例，先确认复购的观察期和分母人群，再按渠道汇总。用相同筛选条件对照 BI 报表和 SQL 结果，检查自然语言查询是否符合业务定义。</p>
+<div class="kpi"><h4>核验要点</h4><p>指标口径 / 统计周期 / 分析维度 / SQL 与 BI 结果核验</p></div>
+</article>
+</div></div>
+</section>
+<section id="skills" class="wrap block">
+<div class="heading"><h2>专业技能</h2><span>Expertise</span></div>
+<div class="ai-skills">
+<div><h3>AI 应用开发</h3><p>从企业数据到业务应用</p></div>
+<dl class="responsibilities">
+<div><dt>智能问数</dt><dd>将自然语言问题拆解为指标、维度、筛选条件和统计周期，把企业指标定义与数据模型对应起来，支持业务用户自主查数。</dd></div>
+<div><dt>AI 编程</dt><dd>运用 Codex 等工具把业务需求转化为可运行的 SQL、Python 脚本和数据应用，开发经营看板、数据处理程序和重复性任务的自动化工具。</dd></div>
+<div><dt>结果核验</dt><dd>围绕新老客划分、收入确认等业务规则，核对查询逻辑、数据粒度与时间范围，用 SQL 明细和标准 BI 报表验证分析结果。</dd></div>
+</dl></div>
+<div class="skills">
+<div><h3>数据湖与数仓架构</h3><p>设计分层数仓、维度模型和主题数据集市。基于 DataWorks、Flink、Hologres 组织离线加工、实时计算与分析查询。</p></div>
+<div><h3>数据治理与质量监控</h3><p>统一指标定义和统计范围，监控数据质量与任务运行状态。数据管道稳定性达 99.5% 以上，针对十亿级数据优化 SQL，查询速度提升 3 倍。</p></div>
+<div><h3>经营分析与 BI 平台</h3><p>设计经营 KPI 体系与管理报表，推动多部门自助分析。熟悉观远 BI、Tableau、FineReport、FineBI 的开发、迁移与维护。</p></div>
+<div><h3>工程开发与项目管理</h3><p>统筹需求梳理、技术方案、开发交付和质量检查。掌握 SQL、Python、Java、PL/SQL 与 Shell，使用 DolphinScheduler、Azkaban 编排调度任务。</p></div>
+</div>
+<div class="education"><strong>许昌学院</strong><span>计算机科学与技术　本科</span><span>数据库系统工程师（国家中级）</span><span>英语四级</span></div>
+</section>
+<section class="wrap block" id="contact">
+<img src="portrait.jpg" alt="刘朝令" width="100" height="124" loading="lazy">
+<div><h2>联系我</h2><p>欢迎交流零售数据、AI 应用和工作机会。</p></div>
+<div class="contact-links"><div><a href="mailto:13525274212@163.com">13525274212@163.com</a><button class="copy" aria-label="复制邮箱" title="复制邮箱"><svg><use href="#copy"/></svg></button></div><a href="tel:+8613525274212">+86 135 2527 4212</a></div>
+</section>
+</main>
+<footer class="wrap"><span>© 刘朝令　Chaoling Liu</span><a href="#home">回到顶部</a></footer>
+<div role="status" id="toast"></div>
+</body></html>
 
-      <div class="w-100">
-        <h2 class="mb-5">生活中的我</h2>
-
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-            <h3 class="mb-0"></h3>
-            <div class="subheading mb-3"></div>
-            <p class="lead mb-5">生活中性格比较安静，借用朋友的话来说就是非常稳重。</p>
-            <p class="lead mb-5">除去工作，业余时间主要分布在：</p>
-            <p class="lead mb-5">1，上海CityWalk;</p>
-            <p class="lead mb-5">2，不定时充电学习;</p>
-            <p class="lead mb-5">3，打游戏/跑步/刷视频;</p>
-            <p class="lead mb-5">爱好方面，个人喜欢拍照美景和画画，然而水平一般。</p>
-            <img src="img/aboutme1.jpg" width="680" height="450">
-            <img src="img/aboutme2.jpg" width="340" height="450">
-            <img src="img/tree.jpg" width="340" height="450">
-            <img src="img/picture.jpg" width="340" height="450">
-            <img src="img/picture2.jpg" width="340" height="450">
-            <p>.</p>
-          </div>
-          <div class="resume-date text-md-right">
-<!--            <span class="text-primary"> <img src="img/aboutme2.jpg" width="340" height="450"></span>-->
-          </div>
-        </div>
-
-
-      </div>
-
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="education">
-      <div class="w-100">
-        <h2 class="mb-5">教育 - Education</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between mb-5">
-          <div class="resume-content">
-<!--            <h4 class="mb-0">学历：&nbsp;&nbsp; 本科 &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; 毕业学校：许昌学院 </h4>-->
-            <div class="subheading mb-3">  毕业学校：&nbsp;&nbsp;<b>许昌学院</b> </div>
-            <div class="subheading mb-3">学&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;历：&nbsp;&nbsp;<b>本科</b> &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; <b>学士学位</b> </div>
-            <div class="subheading mb-3">专&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;业：&nbsp;&nbsp;<b>计算机科学与技术</b> &nbsp;&nbsp;Computer Science and Technology</div><Computer Science and Technology>
-            <div class="subheading mb-3">英&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;语：&nbsp;&nbsp;<b>C E T-4</b> &nbsp;&nbsp; </div><Computer Science and Technology>
-            <p>大学学了很多课...</p> <img src="img/books.jpg" width="500" height="300">
-          </div>
-          <div class="resume-date text-md-right">
-<!--            <img src="img/books.jpg" width="500" height="400">-->
-          </div>
-        </div>
-        
-
-        <div class="resume-item d-flex flex-column flex-md-row justify-content-between">
-          <div class="resume-content">
-            <div class="subheading mb-3">黄昏 ---许昌学院图书馆 </div>
-            <img src="img/library.jpg" height="300" width="500">
-            <h3 class="mb-0"> </h3>
-
-            <p></p>
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary"> </span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="skills">
-      <div class="w-100">
-        <h2 class="mb-5">技术栈</h2>
-        <div class="subheading mb-3" ><b>主要工作场景     :</b></div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;1，ETL开发 </div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;2，数仓建设</div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;3，BI可视化开发      </div>
-        <div class="subheading mb-3" ><b>编程语言 programing Languages :    </b></div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;1，Java语言，熟悉java开发，可以使用SpringBoot，SpringCloud框架进行系统功能模块，JAVA接口开发；
-          </div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;2，Python语言，使用python做ETL产品调度管理，可通过Python代码完成接口接入，ETL数据清洗，可熟练使用pandas,numpy等常用数据分析库；
-          </div>
-        <div class="subheading mb-3" >&nbsp;&nbsp;&nbsp;&nbsp;3，Sql语言能力扎实，可编写复杂sql，存储过程，函数等进行建模，复杂sql语句的性能调优；</div>
-        <div class="subheading mb-3"><b>开发技能:</b></div>
-        <div class="subheading mb-3">&nbsp;&nbsp;&nbsp;&nbsp;1，熟练掌握MySQL，Hive，Oracle，Postgre，GreenPlum，SQLserver 等数据库使用；
-         </div>
-        <div class="subheading mb-3">&nbsp;&nbsp;&nbsp;&nbsp;2，可独立完成数据清洗，数据治理以及建模，搭建过多种业务类型数据库的分层数仓架构；
-          </div>
-        <div class="subheading mb-3">&nbsp;&nbsp;&nbsp;&nbsp;3，熟练使用开源ETL工具，如Datax，Kettle等，调度工具Azkaban,Dolphinschedule调度工具的配置和使用。
-         </div>
-        <div class="subheading mb-3">&nbsp;&nbsp;&nbsp;&nbsp;4，熟悉Hadoop大数据相关组件，掌握Hive/Yarn/Mapreduce/Hdfs相关开发配置。
-          </div>
-        <div class="subheading mb-3">&nbsp;&nbsp;&nbsp;&nbsp;5，熟悉大数据基础架构、业务数仓架构，能够针对业务需求进行合适的技术选型，并持续迭代优化；
-        </div>
-<!--        <ul class="list-inline dev-icons">-->
-<!--          <li class="list-inline-item">-->
-<!--            <i class="fab fa-html5"></i>-->
-<!--          </li>-->
-<!--          <li class="list-inline-item">-->
-<!--            <i class="fab fa-css3-alt"></i>-->
-<!--          </li>-->
-<!--          <li class="list-inline-item">-->
-<!--            <i class="fab fa-js-square"></i>-->
-<!--          </li>-->
-<!--          </li>-->
-<!--          <li class="list-inline-item">-->
-<!--            <i class="fab fa-node-js"></i>-->
-<!--          </li>-->
-<!--          <li class="list-inline-item">-->
-<!--            <i class="fab fa-npm"></i>-->
-<!--          </li>-->
-<!--        </ul>-->
-
-        <div class="subheading mb-3">Workflow</div>
-        <ul class="fa-ul mb-0">
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            框架：JAVAweb--Spring-SpringMVC-MyBatis--SpringBoot--SpringCloud--Hadoop</li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            数据库：MySql--sqlserver--Oracle--Postgre--GreenPlum--Hive</li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            前端：html--js--jquery--Bootstrap</li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            BI系统：Tableau--FineReport--echarts </li>
-          <li>
-            <i class="fa-li fa fa-check"></i>
-            ETL&调度：如Datax--Kettle--Azkaban--Dolphinschedule </li>
-        </ul>
-      </div>
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="interests">
-      <div class="w-100">
-        <h2 class="mb-5">工作经历</h2>
-		 <div class="resume-content">
-          <h3 class="mb-0"></h3>
-          <div class="subheading mb-3"></div>
-          <a><b>①</b></a><br>
-          <a  class="lead mb-5"><b>任职时间：2024.07--至今</b></a><br>
-          <a class="lead mb-5"><b> 公司名称：彼悦(北京)科技有限公司（ubras品牌）</b> </a><br>
-          <a class="lead mb-5"><b> 职位名称：大数据开发工程师</b> </a><br>
-          <a class="lead mb-5"><b> 工作描述：</b> </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;1.公司电商数仓建设，离线/实时；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;2.参与公司财务/物流/用户/供应链等业务模块数仓建设；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;3.搭建BI系统，结合业务需求定制公司财报，业务需求等。</a><br> 
-          <a class="lead mb-5"><b>责任描述：</b></a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第一：数仓开发，承接公司内Dataworks+Hologres+阿里云Flink</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第二：业务数仓搭建，在司期间主发-揽收-签收数据预警，物流/仓库费购计划/物料消耗计划/缺货预警)等。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第三：Bl可视化，为公司开发BI大屏看板等提供数据决策支持。</a><br>
-          <a class="lead mb-5"><b>ps 品牌为天猫内衣类目TOP1。</b></a>
-
-        </div>
-        <div class="resume-content">
-          <h3 class="mb-0"></h3>
-          <div class="subheading mb-3"></div>
-          <a><b>②</b></a><br>
-          <a  class="lead mb-5"><b>任职时间：2023.05--2024.05</b></a><br>
-          <a class="lead mb-5"><b> 公司名称：上海时宜品牌管理公司（full of hope 品牌）</b> </a><br>
-          <a class="lead mb-5"><b> 职位名称：数据开发工程师</b> </a><br>
-          <a class="lead mb-5"><b> 工作描述：</b> </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;1.负责公司电商业务数据接入，整体数仓搭建（从0到1）；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;2.盘清收入逻辑，结合财务/业务等场景建模/开发编码，完成数仓标准化；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;3.搭建BI系统，结合业务需求定制公司财报，月报，看板等。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;4.负责公司收入数据，商品价盘/成本管控，消费者体验管理。</a><br>
-          <a class="lead mb-5"><b>责任描述：</b></a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第一：数据开发，对接财务团队完成收入口径梳理，确定好口径并完成数据清洗，建模，指标开发，为公司提供了基本的业务财务一体化数据来源，涉及业务场景有直播间/短视频，达人带货，刷单等。开发流程：业务分析数据，公共平台ods数据接入，通过Python/Java/Sql 清洗数据完成建模，数仓分层，业务逻辑编码，指标建设，以及应用数据开发。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第二：数仓搭建，初期使用Python进行数据接入，并进行数据清洗建模，基于mysql/postgre数据库开发了三层数仓架构，后续基于大数据开发平台（类似dataworks,基于datax+自研调度+greenplum分布式数据库）重新搭建，提升了开发效率，一人独立完成了分主题域的五层标准数仓开发，统一管理起来公司数据资产。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第三：BI可视化，入职初期公司使用tableau,后续搭建开发了帆软FineReport系统，管理BI后台。开发财务/业务等几十张业务场景报表以及看板，搭建维护BI系统为公司经营发展提供数据决策支持。</a><br>
-          <a class="lead mb-5"><b>根据上述主要业务场景工作，最终输出数据决策依赖。</b></a>
-
-        </div>
-        <div class="resume-content">
-          <h3 class="mb-0"></h3>
-          <div class="subheading mb-3"></div>
-          <a><b>③</b></a><br>
-          <a  class="lead mb-5"><b>任职时间：2021.08--2023.04</b></a><br>
-          <a class="lead mb-5"><b> 公司名称：上海海鼎科技软件公司</b> </a><br>
-          <a class="lead mb-5"><b> 职位名称：数据开发工程师</b> </a><br>
-          <a class="lead mb-5"><b> 工作描述：</b> </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;1.负责公司标准ETL，数仓产品研发工作；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;2.根据公司以及项目需求，定制开发业务报表使用；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;3.结合项目情况，开发定制化数仓，以及系统功能开发；</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;4.数据中台开发，驾驶舱报表大屏开发，第三方数据接口开发</a><br>
-          <a class="lead mb-5"><b>责任描述：</b></a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第一：数仓建设，在司任职期间通过根据商业数据结构形态和相关数据，开发出一套完整的地产商业数仓体系，由Talend，Datax的ETL数据抽取和Python脚本，存储过程，不同数据库（Mysql，Oracle）以及Azkaban调度工具结合的数据仓库，在多个项目以及不同数据库运行。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第二：报表开发，基于FineReport工具根据不同业务开发维护财务，销售，营运，招商等模块的标准报表制品，结合客户项目完成的第三方定制化需求的报表开发，此外还负责公司内部开发经营分析报表，人事考核等报表。</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第三：接口开发，因数仓建设需要对接第三方客流车流会员等数据以及数据大屏的后端接口数据开发，负责使用Python或者Java代码进行相关模块的开发工作，对接或提供接口完成数据对接服务。 </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第四：数据中台，负责公司研发中心的数据相关平台，主要负责其中的ETL调度与驾驶舱可视化。数据可视化平台的建设与开发，公司内标准ETL的研发升级与维护，开发数据平台标准的数仓架构维护与更新，以及相关报表制品的研发。</a><br>
-
-        </div>
-        <div class="resume-content">
-          <h3 class="mb-0"></h3>
-          <div class="subheading mb-3"></div>
-          <a><b>④</b></a><br>
-          <a  class="lead mb-5"><b>任职时间：2019.12--2021.07</b></a><br>
-          <a class="lead mb-5"><b> 公司名称：中国波司登集团（波司登品牌）</b> </a><br>
-          <a class="lead mb-5"><b> 职位名称：数仓开发</b> </a><br>
-          <a class="lead mb-5"><b> 工作描述：</b> </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;负责公司内部数据平台的开发，将企业中接入的ODS数据进行有效的整合，结合业务需求建模并快速准确的提供报表并提出决策依据，帮助企业做出明智的业务经营决策。通过 ORACLE 数据库建模，帆软，永洪，BO可视化工具开发，将数据展现到报表/邮件/大屏/小程序等，用数据仓库技术、线上分析处理技术、数据挖掘和数据展现技术进行数据分析以实现商业价值。</a><br>
-
-          <a class="lead mb-5"><b>责任描述：</b></a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第一：负责和各部门的业务沟通业务流程,负责集团的线下零售销售，财务，人资，商品，仓库，供应链等部门的数据建模; </a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第二：ORACLE离线数仓开发，Plsql 开发存储过程，及函数的编写与维护，使用ETL对数据抽取，加载，转换和脚本开发;</a><br>
-          <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;第三：根据业务需求通过 BI 报表展现的开发，数据存储，存储过程代码的研发以及性能优化。</a><br>
-
-        </div>
-
-   
-      </div>
-
-    </section>
-
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="awards">
-      <div class="w-100">
-        <h2 class="mb-5">想法和目标</h2>
-        <a class="lead mb-5"><b> 自我评价：</b> </a><br>
-        <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;1.学习能力还行；</a><br>
-        <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;2.对新技术有着强烈的好奇心；</a><br>
-        <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;3.有责任心也乐于从事有挑战性的工作；</a><br>
-        <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;4.乐于与用户以及同事和领导沟通；</a><br>
-        <a class="lead mb-5">&nbsp;&nbsp;&nbsp;&nbsp;5.做事勤勉。</a><br>
-
-
-        <a  class="lead mb-5"><b>想法：  </b></a><br>
-        <a  class="lead mb-5"><b>&nbsp;&nbsp;&nbsp;&nbsp;工作也很多年有些经验了，甲方乙方公司都呆过，薪资和心态都在变化，感觉能否在一家公司发挥作用，长久的任职，最重要的还是团队氛围，因此希望未来能进入一个氛围融洽的团队。</b></a><br>
-        <a class="lead mb-5"><b> 目标：</b> </a><br>
-        <a  class="lead mb-5"><b>&nbsp;&nbsp;&nbsp;&nbsp;以前的目标是成为全栈工程师，后来发现任重而道远，慢慢提升吧。</b></a><br>
-        <a  class="lead mb-5"><b>&nbsp;&nbsp;&nbsp;&nbsp;现在的目标是多掌握几个大数据生态技术栈，提升技术能力，多和业务交流获取知识，提升业务能力。工作把代码写好，数据开发好，利用数据做有效分析。</b></a><br>
-
-        <!--        <ul class="fa-ul mb-0">-->
-<!--          <li>-->
-<!--            <i class="fa-li fa fa-trophy text-warning"></i>-->
-<!--            挣他一个亿</li>-->
-<!--          <li>-->
-<!--            <i class="fa-li fa fa-trophy text-warning"></i>-->
-<!--            前端大牛</li>-->
-<!--          <li>-->
-<!--            <i class="fa-li fa fa-trophy text-warning"></i>-->
-<!--            后端大牛</li>-->
-<!--          <li>-->
-<!--            <i class="fa-li fa fa-trophy text-warning"></i>-->
-<!--            1<sup>st</sup>-->
-<!--            全栈开发工程师</li>-->
-<!--          <li>-->
-<!--        </ul>-->
-      </div>
-    </section>
-    <hr class="m-0">
-
-    <section class="resume-section p-3 p-lg-5 d-flex align-items-center" id="resume">
-      <div class="w-100">
-        <h2 class="mb-5" onclick="download()">简历下载</h2>
-        <p>.如果本人工作经验和您招聘相符合，欢迎点击下方按钮下载我的简历.</p>
-        <p class="mb-0">.期待能够加入一个团结氛围良好的团队 .</p>
-        <br>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<button onclick="download()" >点我下载</button>
-      </div>
-    </section>
-  </div>
-
-  <!-- Bootstrap core JavaScript -->
-  <script src="vendor/jquery/jquery.min.js"></script>
-  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Plugin JavaScript -->
-  <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-  <!-- Custom scripts for this template -->
-  <script src="js/resume.min.js"></script>
-
- <!-- <a href="http://localhost:8080/add/a1">add</a>-->
- <!-- <input type="button"  onclick="download()" value="下载简历">-->
-<script>
-  function download() {
-      if (confirm("确认是否要下载？")){
-          location.href="img/刘朝令简历.pdf"
-      }
-
-  }
-</script>
-   <!-- <p class="footer"  >备案号：<a href="https://beian.miit.gov.cn/#/Integrated/index" rel="nofollow" target="_blank"  >豫ICP备2024068031号</a></p>-->
-
-</body>
-
-</html>
 
